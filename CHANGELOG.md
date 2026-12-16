@@ -1,4 +1,10 @@
 # Change Log
+# [v1.6.0](https://github.com/auth0/auth0-guardian.js/tree/v1.6.0) (2026-12-16)
+[Full Changelog](https://github.com/auth0/auth0-guardian.js/compare/v1.5.1...v1.6.0)
+
+**Fixed**
+- Upgraded `superagent` from 3.x to `^10.2.3` [\#117](https://github.com/auth0/auth0-guardian.js/pull/117) ([kbrimble](https://github.com/kbrimble)). superagent 3.x read `OutgoingMessage.prototype._headers` when following a 301/302/303 redirect; that property was removed in Node 24, so the redirect handler threw inside the HTTP response listener and crashed the process. Added `http_client` tests covering redirects, 4xx error mapping and `completeResponse`.
+
 # [v1.5.1](https://github.com/auth0/auth0-guardian.js/tree/v1.5.1) (2026-10-08)
 [Full Changelog](https://github.com/auth0/auth0-guardian.js/compare/v1.5.0...v1.5.1)
 
