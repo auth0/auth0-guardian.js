@@ -19,7 +19,9 @@ jobs:
         with:
           node-version: '24'
           registry-url: 'https://registry.npmjs.org'
-          package-manager-cache: false  # never use caching in release builds
+          package-manager-cache: false  # never use caching in release build
+      - run: npm i
+      - run: npm run build
       - run: npm test
       - run: npm publish --access public --provenance
         env:
