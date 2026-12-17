@@ -16,7 +16,6 @@
     "superagent": "^10.2.3"
   },
   "devDependencies": {
-    "auth0-style": "github:auth0/javascript",
     "chai": "^3.5.0",
     "chai-as-promised": "^5.3.0",
     "concurrently": "^3.1.0",
